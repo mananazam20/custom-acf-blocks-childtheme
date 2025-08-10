@@ -1,0 +1,19 @@
+{
+    "name": "acf/main-banner",
+    "title": "Main Banner",
+    "description": "A custom banner block that uses ACF fields.",
+    "style": [ "file:./main-banner.css" ],
+    "editorStyle": [ "file:./main-banner.css" ],
+    "script": [ "file:./main-banner.js" ], 
+    "editorScript": "file:./main-banner.js",
+    "category": "custom-acf-blocks",
+    "icon": "admin-comments",
+    "keywords": ["main-banner", "banner"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "main-banner.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

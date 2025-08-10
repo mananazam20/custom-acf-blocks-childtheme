@@ -1,0 +1,269 @@
+/*
+Theme Name: Asset Sonar
+Theme URI: https://wordpress.org/themes/twentytwentyfive/
+Description: Child theme for the Astra
+Author: Manan Azam
+Author URI: https://yourwebsite.com
+Template: astra
+Version: 1.0.0
+Text Domain: astra-child
+
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+main.has-global-padding {
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --white: #ffffff;
+    --black: #000000;
+    --sea-green: #35e6bb;
+    --blue: #045cc9;
+    --text-light-gray: #777;
+}
+
+body {
+    background-color: var(--white);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+h2 {
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.is-layout-constrained> :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+.btn-btn {
+    background-color: var(--blue);
+    color: var(--white) !important;
+    padding: 10px 20px;
+    font-weight: 600;
+    max-width: max-content;
+    border-radius: 8px;
+    line-height: 100%;
+    font-size: 16px;
+    display: inline-block;
+}
+
+.btn-btn a {
+    text-decoration: none;
+    font-size: 16px;
+    color: var(--white);
+
+}
+
+.has-global-padding {
+    padding: 0px !important;
+    margin: 0px !important;
+}
+
+.wp-block-post-title {
+    display: none;
+}
+
+.container {
+    max-width: 1320px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+img {
+    width: 100%;
+}
+
+section {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    max-width: 100% !important;
+}
+
+main {
+    margin-top: 0px !important;
+}
+
+.ast-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0px !important;
+}
+
+/* 
+header */
+
+
+.site-header {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 0.75rem 0;
+}
+
+.header-container {
+    max-width: 1320px;
+}
+
+.header-container .header-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+
+}
+
+.header-logo a {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #333;
+
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.nav-menu a:hover {
+    color: #0073e6;
+}
+
+.header-login .login-btn {
+    background: #0073e6;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.header-login .login-btn:hover {
+    background: #005bb5;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle {
+    color: var(--white);
+    background-color: var(--blue);
+    padding: 10px 20px;
+}
+
+#menu-item-89 {
+    background-color: var(--blue);
+    color: var(--white) !important;
+    padding: 10px 20px;
+    font-weight: 600;
+    max-width: max-content;
+    border-radius: 8px;
+    line-height: 100%;
+    font-size: 16px;
+    display: inline-block;
+}
+
+#menu-item-89 a {
+    text-decoration: none;
+    font-size: 16px;
+    color: var(--white);
+}
+
+@media (max-width : 1350px) {
+    .header-container .header-wrap {
+        margin: 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 99px;
+        left: 0;
+        width: 94%;
+        background: #fff;
+        border-top: 1px solid #eee;
+        padding: 1rem;
+        max-width: 726px;
+        margin: 0 auto;
+        right: 0;
+        border-radius: 8px;
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .nav-menu.open {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        gap: 1rem;
+    }
+}
+
+
+@media (max-width : 767px) {
+    .header-login {
+        display: none;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .container {
+        padding: 0px;
+    }
+
+    section {
+        padding-top: 50px !important;
+        padding-bottom: 50px !important;
+    }
+
+    h1.banner-title {
+        line-height: 110%;
+    }
+}
+
+@media (min-width : 768px) {
+    #menu-item-89 {
+        display: none;
+
+    }
+
+
+}

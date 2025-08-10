@@ -1,0 +1,19 @@
+{
+    "name": "acf/signup-form",
+    "title": "signup-form",
+    "description": "A custom signup form block that uses ACF fields.",
+    "style": [ "file:./signup.css" ],
+    "editorStyle": [ "file:./signup.css" ],
+    "script": [ "file:./signup-form.js" ], 
+    "editorScript": "file:./signup-form.js",
+    "category": "custom-acf-blocks",
+    "icon": "admin-comments",
+    "keywords": ["signup-form", "signup-form"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "signup-form.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

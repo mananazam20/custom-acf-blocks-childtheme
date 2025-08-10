@@ -1,0 +1,19 @@
+{
+    "name": "acf/quote",
+    "title": "quote",
+    "description": "A custom quote block that uses ACF fields.",
+    "style": [ "file:./quote.css" ],
+    "editorStyle": [ "file:./quotemain-banner.css" ],
+    "script": [ "file:./quote.js" ], 
+    "editorScript": "file:./quote.js",
+    "category": "custom-acf-blocks",
+    "icon": "admin-comments",
+    "keywords": ["quote", "banner"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "quote.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}

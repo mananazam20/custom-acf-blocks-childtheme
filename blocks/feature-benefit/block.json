@@ -1,0 +1,19 @@
+{
+    "name": "acf/feature-benefit",
+    "title": "Feature Benefit",
+    "description": "A custom Feature Benefit section that uses ACF fields.",
+    "style": [ "file:./feature-benefit.css" ],
+    "editorStyle": [ "file:./feature-benefit.css" ],
+    "script": [ "file:./feature-benefit.js" ], 
+    "editorScript": "file:./feature-benefit.js",
+    "category": "custom-acf-blocks",
+    "icon": "admin-comments",
+    "keywords": ["feature-benefit", "feature"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "feature-benefit.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}
